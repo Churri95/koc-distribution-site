@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="format-detection" content="telephone=no">
+<title>Produits & Machines | KOC Distribution</title>
+
+<meta name="description" content="Exemples de produits (snacks, boissons, café) et présentation des machines de distribution automatiques KOC Distribution, incluant fontaines à eau." />
+<meta name="robots" content="index,follow" />
+<meta name="theme-color" content="#0b3a6e" />
+
+<!-- Favicons (page dans /pages -> ../assets) -->
+<link rel="icon" href="../assets/img/favicon_io/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicon_io/favicon-16x16.png">
+<link rel="apple-touch-icon" href="../assets/img/favicon_io/apple-touch-icon.png">
+
+<link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="topbar">
+    <div class="container">
+    <nav class="nav">
+        <a class="brand" href="../index.html">
+        <img src="../assets/img/logo-koc.png" alt="Logo KOC Distribution">
+        <div>
+            <strong>KOC Distribution</strong>
+            <span>Distributeurs automatiques & fontaines à eau pour professionnels</span>
+        </div>
+        </a>
+
+        <div class="nav-links">
+        <a href="services.html">Services</a>
+        <a href="produits.html" aria-current="page">Produits & Machines</a>
+        <a href="devis.html">Devis</a>
+        <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+        <a class="btn linklike" href="contact.html">Être rappelé</a>
+        <a class="btn primary" href="devis.html">Demander un devis</a>
+        <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobilePanel">
+            <span></span>
+        </button>
+        </div>
+    </nav>
+
+    <div id="mobilePanel" class="mobile-panel">
+        <a href="services.html">Services</a>
+        <a href="produits.html" aria-current="page">Produits & Machines</a>
+        <a href="devis.html">Devis</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="politique-confidentialite.html">Confidentialité</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="cgu.html">CGU</a>
+        <a href="cgv.html">CGV</a>
+    </div>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="section">
+    <div class="container">
+        <div class="panel">
+        <div class="kicker">Catalogue</div>
+        <h1>Produits & machines</h1>
+        <p style="max-width:85ch;">
+            Voici des exemples de produits pouvant être intégrés dans les distributeurs (snacks, boissons fraîches, boissons chaudes).
+            Les références exactes sont adaptables selon vos besoins et la fréquentation du site.
+        </p>
+
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn primary" href="devis.html">Demander une proposition</a>
+            <a class="btn" href="#machines">Voir les machines</a>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- PRODUITS -->
+    <section class="section tight">
+    <div class="container">
+        <div class="panel">
+        <div class="kicker">Exemples de produits</div>
+        <h2>Snacks & boissons</h2>
+        <p class="small">Exemples non exhaustifs. Les produits peuvent être adaptés (selon disponibilités et préférences).</p>
+
+        <!-- Filtres -->
+        <div class="filters" role="tablist" aria-label="Catégories">
+            <button class="chip is-active" type="button" data-filter="all">Tout</button>
+            <button class="chip" type="button" data-filter="snack">Snacks</button>
+            <button class="chip" type="button" data-filter="boisson">Boissons</button>
+            <button class="chip" type="button" data-filter="chaud">Boissons chaudes</button>
+        </div>
+
+        <!-- Grille produits -->
+        <div class="product-grid" id="productGrid">
+
+            <!-- SNACKS -->
+            <article class="product" data-cat="snack">
+            <div class="product-badge">Snack</div>
+            <div class="product-title">Barres & encas</div>
+            <div class="product-desc">Barres céréales, chocolatées, protéinées (selon demande).</div>
+            </article>
+
+            <article class="product" data-cat="snack">
+            <div class="product-badge">Snack</div>
+            <div class="product-title">Chips & salés</div>
+            <div class="product-desc">Chips, biscuits apéritifs, crackers, options “light” possibles.</div>
+            </article>
+
+            <article class="product" data-cat="snack">
+            <div class="product-badge">Snack</div>
+            <div class="product-title">Biscuits & sucrés</div>
+            <div class="product-desc">Biscuits, cookies, gaufrettes, confiseries (selon habitudes du site).</div>
+            </article>
+
+            <article class="product" data-cat="snack">
+            <div class="product-badge">Snack</div>
+            <div class="product-title">Encas “équilibrés”</div>
+            <div class="product-desc">Fruits secs, compotes, alternatives mieux notées (selon demande).</div>
+            </article>
+
+            <!-- BOISSONS -->
+            <article class="product" data-cat="boisson">
+            <div class="product-badge">Boisson</div>
+            <div class="product-title">Eaux</div>
+            <div class="product-desc">Eau plate / gazeuse, différents formats possibles.</div>
+            </article>
+
+            <article class="product" data-cat="boisson">
+            <div class="product-badge">Boisson</div>
+            <div class="product-title">Sodas</div>
+            <div class="product-desc">Sodas classiques, versions sans sucre selon demande.</div>
+            </article>
+
+            <article class="product" data-cat="boisson">
+            <div class="product-badge">Boisson</div>
+            <div class="product-title">Jus & thés</div>
+            <div class="product-desc">Jus, boissons aux fruits, thés glacés (selon profil d’utilisation).</div>
+            </article>
+
+            <article class="product" data-cat="boisson">
+            <div class="product-badge">Boisson</div>
+            <div class="product-title">Boissons énergétiques</div>
+            <div class="product-desc">Optionnel, selon réglementation et demande du site.</div>
+            </article>
+
+            <!-- CHAUD -->
+            <article class="product" data-cat="chaud">
+            <div class="product-badge">Chaud</div>
+            <div class="product-title">Café en grains</div>
+            <div class="product-desc">Espresso, café long, café au lait.</div>
+            </article>
+
+            <article class="product" data-cat="chaud">
+            <div class="product-badge">Chaud</div>
+            <div class="product-title">Cappuccino</div>
+            <div class="product-desc">Cappuccino classique et cappuccino noisette.</div>
+            </article>
+
+            <article class="product" data-cat="chaud">
+            <div class="product-badge">Chaud</div>
+            <div class="product-title">Chocolat</div>
+            <div class="product-desc">Chocolat lait, chocolat fort, chocolat chaud.</div>
+            </article>
+
+            <article class="product" data-cat="chaud">
+            <div class="product-badge">Chaud</div>
+            <div class="product-title">Thé à la menthe</div>
+            <div class="product-desc">Option boisson chaude (selon machine).</div>
+            </article>
+
+        </div>
+
+        <div class="note">
+            <strong>Sur-mesure :</strong> vous pouvez demander des références spécifiques. Nous adaptons le contenu des machines au profil du site.
+        </div>
+        </div>
+    </div>
+    </section>
+
+
+    <!-- =========================
+    SOMMAIRE PRODUITS
+========================= -->
+<section class="section tight" id="produits-sommaire">
+<div class="container">
+    <div class="card product-summary">
+    <span class="kicker">Accès rapide</span>
+    <h2 style="margin-bottom:12px;">Nos équipements</h2>
+
+    <nav class="summary-nav">
+        <a href="#machines" class="summary-link">
+        🥤 Machines snacks & boissons
+        </a>
+
+        <a href="#cafe" class="summary-link">
+        ☕ Machines à café
+        </a>
+
+        <a href="#fontaines" class="summary-link">
+        💧 Fontaines à eau
+        </a>
+    </nav>
+    </div>
+</div>
+</section>
+
+<!-- =========================
+    SECTION 1 — MACHINES SNACKS / BOISSONS
+========================= -->
+<section class="section" id="machines">
+<div class="container">
+    <div class="panel">
+    <div class="kicker">Nos équipements</div>
+    <h2>Machines snacks & boissons</h2>
+    <p style="max-width:85ch;">
+        Des distributeurs adaptés à votre site pour proposer snacks, canettes et bouteilles.
+        Les configurations (température, moyens de paiement, références) varient selon le lieu et le besoin.
+    </p>
+
+    <!-- MACHINE 1 - SNAKKY RY -->
+    <article class="machine-card" style="margin-top:18px;">
+        <div class="machine-head">
+        <div>
+            <h2 class="badge">Distributeur snacks & boissons</h2>
+            <h3 class="machine-title">SNAKKY RY</h3>
+            <p class="machine-subtitle">
+            Large choix de snacks, canettes et bouteilles. Température réglable selon configuration.
+            Installation et gestion possibles en mise à disposition.
+            </p>
+        </div>
+
+        <div class="machine-visual">
+            <img
+            src="../assets/img/snakky-ry.jpg"
+            alt="Distributeur automatique SNAKKY RY"
+            loading="lazy"
+            width="520"
+            height="520"
+            >
+        </div>
+        </div>
+
+        <div class="machine-grid">
+        <section class="machine-panel">
+            <h4 class="panel-title">Points forts</h4>
+            <ul style="margin:0;padding-left:18px;">
+            <li>Visuel produits attractif</li>
+            <li>Réassort & maintenance possibles par KOC Distribution</li>
+            <li>Choix produits personnalisables selon vos besoins</li>
+            <li>Prédisposition systèmes de paiement (selon options)</li>
+            </ul>
+            <p class="panel-note">
+            Les produits (snacks/boissons) et la configuration varient selon le site.
+            </p>
+        </section>
+
+        <section class="machine-panel">
+            <h4 class="panel-title">Fiche technique</h4>
+            <div class="specs">
+            <div class="spec-row">
+                <span class="spec-k">Dimensions</span>
+                <span class="spec-v">H 1700 × L 701 × P 854 mm</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Poids</span>
+                <span class="spec-v">190 kg</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Alimentation</span>
+                <span class="spec-v">230 V ~ / 50 Hz</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Puissance max</span>
+                <span class="spec-v">345 W</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Capacité (indicatif)</span>
+                <span class="spec-v">Snacks / canettes / bouteilles</span>
+            </div>
+            </div>
+
+            <details class="machine-details">
+            <summary>Utilisation & options</summary>
+            <ul>
+                <li>Température réglable (selon configuration).</li>
+                <li>Réglage des prix par sélection (selon paramétrage).</li>
+                <li>Compatibilité paiement selon options installées.</li>
+            </ul>
+            </details>
+        </section>
+        </div>
+    </article>
+
+    <div class="cta-band" style="margin-top:18px;">
+        <div>
+        <h3 style="margin:0;">Vous voulez une proposition adaptée à votre site ?</h3>
+        <p class="small" style="margin:6px 0 0 0;">
+            Indiquez le lieu, l’effectif et les produits souhaités.
+        </p>
+        </div>
+        <a class="btn primary" href="devis.html">Demander un devis</a>
+    </div>
+    </div>
+</div>
+</section>
+
+
+<!-- =========================
+    SECTION 2 — MACHINES À CAFÉ
+========================= -->
+<section class="section tight" id="cafe">
+<div class="container">
+    <div class="panel">
+    <div class="kicker">Boissons chaudes</div>
+    <h2>Machines à café</h2>
+    <p style="max-width:85ch;">
+        Café en grains et boissons chaudes : une solution idéale pour bureaux, ateliers et espaces pause.
+        Les recettes et sélections sont ajustables selon vos préférences.
+    </p>
+
+    <!-- MACHINE 2 - NECTA KIKKO RY -->
+    <article class="machine-card" style="margin-top:18px;">
+        <div class="machine-head">
+        <div>
+            <h2 class="badge">Machine à boissons chaudes</h2>
+            <h3 class="machine-title">Necta Kikko RY</h3>
+            <p class="machine-subtitle">
+            Café en grains + large choix de boissons chaudes. Idéal bureaux, ateliers, espaces pause.
+            Recettes ajustables selon le site.
+            </p>
+        </div>
+
+        <div class="machine-visual">
+            <img
+            src="../assets/img/kikko-ry.jpg"
+            alt="Machine à café Necta Kikko RY"
+            loading="lazy"
+            width="520"
+            height="520"
+            >
+        </div>
+        </div>
+
+        <div class="machine-grid">
+        <section class="machine-panel">
+            <h4 class="panel-title">Boissons (exemples)</h4>
+            <ul class="chips">
+            <li class="chip">Espresso</li>
+            <li class="chip">Café long</li>
+            <li class="chip">Café au lait</li>
+            <li class="chip">Macchiato</li>
+            <li class="chip">Cappuccino</li>
+            <li class="chip">Cappuccino noisette</li>
+            <li class="chip">Chocolat</li>
+            <li class="chip">Chocolat fort</li>
+            <li class="chip">Chocolat au lait</li>
+            <li class="chip">Lait</li>
+            <li class="chip">Thé à la menthe</li>
+            </ul>
+            <p class="panel-note">
+            Les recettes et sélections peuvent être ajustées selon vos préférences.
+            </p>
+        </section>
+
+        <section class="machine-panel">
+            <h4 class="panel-title">Fiche technique</h4>
+            <div class="specs">
+            <div class="spec-row">
+                <span class="spec-k">Hauteur</span>
+                <span class="spec-v">1700 mm</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Hauteur (ciel élevé)</span>
+                <span class="spec-v">1985 mm</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Largeur</span>
+                <span class="spec-v">540 mm</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Profondeur</span>
+                <span class="spec-v">690 mm</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Encombrement (porte ouverte)</span>
+                <span class="spec-v">1120 mm</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Poids</span>
+                <span class="spec-v">114 kg</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Alimentation</span>
+                <span class="spec-v">230 V ~ / 50 Hz</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Puissance installée</span>
+                <span class="spec-v">1800 W</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-k">Gobelets (indicatif)</span>
+                <span class="spec-v">~490 (Ø 70–71 mm)</span>
+            </div>
+            </div>
+
+            <details class="machine-details">
+            <summary>Conseils d’installation</summary>
+            <ul>
+                <li>Prévoir une distance d’au moins 4 cm entre l’arrière de la machine et le mur (aération).</li>
+                <li>Inclinaison maximale : 2° (pieds réglables).</li>
+                <li>Installation et entretien par personnel qualifié.</li>
+            </ul>
+            </details>
+        </section>
+        </div>
+    </article>
+            <div class="cta-band" style="margin-top:18px;">
+        <div>
+        <h3 style="margin:0;">Vous voulez une proposition adaptée à votre site ?</h3>
+        <p class="small" style="margin:6px 0 0 0;">
+            Indiquez le lieu, l’effectif et les produits souhaités.
+        </p>
+        </div>
+        <a class="btn primary" href="devis.html">Demander un devis</a>
+    </div>
+    </div>
+</div>
+</section>
+
+
+<!-- =========================
+    SECTION 3 — FONTAINES À EAU
+========================= -->
+<section class="section tight" id="fontaines">
+<div class="container">
+    <div class="panel">
+    <div class="kicker">Hydratation</div>
+    <h2>Fontaines à eau professionnelles</h2>
+
+    <p style="max-width:85ch;">
+        Nous proposons des solutions de <strong>fontaines à eau</strong> (sur réseau ou à bonbonne),
+        avec installation possible et options de maintenance selon votre besoin.
+    </p>
+
+    <div class="grid-2" style="margin-top:14px;">
+        <div class="card">
+        <h3>Fontaine sur réseau (sans bonbonne)</h3>
+        <p>
+            Raccordée directement au réseau d’eau potable : <strong>aucune bonbonne</strong>.
+        </p>
+        <ul style="margin:0;padding-left:18px;">
+            <li>Usage régulier (bureaux, ateliers, accueil)</li>
+            <li>Solution économique et écologique</li>
+            <li>Eau fraîche / tempérée / chaude (selon modèle)</li>
+        </ul>
+        </div>
+
+        <div class="card">
+        <h3>Fontaine à bonbonne</h3>
+        <p>
+            Solution flexible ne nécessitant pas de raccordement au réseau.
+        </p>
+        <ul style="margin:0;padding-left:18px;">
+            <li>Installation rapide</li>
+            <li>Adaptée aux sites sans arrivée d’eau</li>
+            <li>Formats et capacités variables</li>
+        </ul>
+        </div>
+    </div>
+
+    <div class="note">
+        <strong>Marques :</strong> nous pouvons travailler avec <strong>toutes les marques</strong>.
+        En exemple, nous recommandons souvent la marque <strong>Oasis</strong>.
+    </div>
+
+    <!-- EXEMPLE : OASIS KALIX -->
+    <article class="machine-card" style="margin-top:18px;">
+        <div class="machine-head">
+        <div>
+            <h2 class="badge">Fontaine à eau sur réseau</h2>
+            <h3 class="machine-title">Kalix – Oasis</h3>
+            <p class="machine-subtitle">
+            Exemple de modèle recommandé : raccordée au réseau, design sobre,
+            adaptée aux environnements professionnels.
+            </p>
+        </div>
+
+        <div class="machine-visual">
+            <img
+            src="../assets/img/oasis-kalix.jpg"
+            alt="Fontaine à eau Kalix Oasis"
+            loading="lazy"
+            width="520"
+            height="520"
+            >
+        </div>
+        </div>
+
+        <div class="machine-grid">
+        <section class="machine-panel">
+            <h4 class="panel-title">Points forts</h4>
+            <ul style="margin:0;padding-left:18px;">
+            <li>Raccordement direct au réseau (sans bonbonnes)</li>
+            <li>Eau froide / tempérée / chaude selon configuration</li>
+            <li>Solution pratique pour bureaux et espaces d’accueil</li>
+            <li>Entretien et maintenance possibles</li>
+            </ul>
+        </section>
+
+        <section class="machine-panel">
+            <h4 class="panel-title">Informations</h4>
+            <p class="small" style="margin:0;">
+            Modèle cité à titre d’exemple. Le choix final dépend du site,
+            des options souhaitées et de la disponibilité des équipements.
+            </p>
+        </section>
+        </div>
+    </article>
+
+    <div class="cta-band" style="margin-top:18px;">
+        <div>
+        <h3 style="margin:0;">Vous voulez une fontaine adaptée à votre site ?</h3>
+        <p class="small" style="margin:6px 0 0 0;">
+            Dites-nous si vous préférez une solution sur réseau ou à bonbonne.
+        </p>
+        </div>
+        <a class="btn primary" href="devis.html">Demander un devis</a>
+    </div>
+
+    </div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+    <div class="footer-grid">
+        <div>
+        <strong>KOC Distribution</strong>
+        <div class="fineprint">
+            Vente, installation et gestion de distributeurs automatiques, machines à café et fontaines à eau pour professionnels.
+        </div>
+        </div>
+
+        <div class="footer-links">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="politique-confidentialite.html">Confidentialité</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="cgu.html">CGU</a>
+        <a href="cgv.html">CGV</a>
+        </div>
+    </div>
+
+    <div class="fineprint">
+        © <span id="year"></span> KOC Distribution – Tous droits réservés.
+        <a href="#" data-open-cookie-prefs>Gérer les cookies</a>
+    </div>
+    </div>
+</footer>
+
+<script src="../assets/js/app.js"></script>
+
+<!-- Filtre produits -->
+<script>
+    (function () {
+    const buttons = document.querySelectorAll("[data-filter]");
+    const items = document.querySelectorAll(".product");
+
+    const setActive = (btn) => {
+        buttons.forEach(b => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+    };
+
+    const apply = (cat) => {
+        items.forEach(item => {
+        const itemCat = item.getAttribute("data-cat");
+        item.style.display = (cat === "all" || cat === itemCat) ? "" : "none";
+        });
+    };
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", () => {
+        const cat = btn.getAttribute("data-filter");
+        setActive(btn);
+        apply(cat);
+        });
+    });
+    })();
+</script>
+
+</body>
+</html>
